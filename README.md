@@ -9,7 +9,7 @@ Launcher da BOXTV para o [Media Station X](https://msx.benzac.de/info/), com doi
 
 1. Instale o **Media Station X** na loja de apps da TV.
 2. Abra o app e vá em **Settings → Start Parameter → Setup**.
-3. Digite `id:igd:boxtv1` (link curto) e ative o cadeado de segurança (HTTPS).
+3. Digite `id:igd:nand1` (link curto) e ative o cadeado de segurança (HTTPS).
    - Também funciona o endereço completo: `oikk3673-a11y.github.io`.
 4. Confirme. O launcher BOXTV abre toda vez que o app iniciar.
 
